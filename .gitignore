@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.raycast/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+.idea/
+.vscode/*.log
+*.swp
+
+# Local test artifacts / env secrets
+.env
+.env.*
+!.env.example
+coverage/

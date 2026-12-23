@@ -1,0 +1,111 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "devcrypto-privacy-ai-bar",
+  "title": "DevCrypto Privacy & AI Bar",
+  "description": "Zero-telemetry macOS privacy & AI developer command bar: 1-keystroke clipboard secret redactor, offline MCP & SKILL.md security auditor, Privacy Suite launcher, and Base ERC-8021 Builder Code codec.",
+  "icon": "command-icon.png",
+  "author": "shah_limon",
+  "platforms": [
+    "macOS"
+  ],
+  "categories": [
+    "Developer Tools",
+    "Security",
+    "Productivity"
+  ],
+  "license": "MIT",
+  "preferences": [
+    {
+      "name": "redactionSeverityThreshold",
+      "title": "Redaction Severity Threshold",
+      "description": "Minimum severity level redacted by 'Redact Clipboard for AI Chat'.",
+      "type": "dropdown",
+      "required": false,
+      "default": "Medium",
+      "data": [
+        {
+          "title": "Medium & Above (All 12 Rules: Keys + PII + Private IPs)",
+          "value": "Medium"
+        },
+        {
+          "title": "High & Critical (API Keys, Tokens, JWTs, DB URIs, Private Keys)",
+          "value": "High"
+        },
+        {
+          "title": "Critical Only (Live Keys, Credentials & Private Keys)",
+          "value": "Critical"
+        }
+      ]
+    },
+    {
+      "name": "workspaceScanPaths",
+      "title": "Additional Workspace Paths to Audit",
+      "description": "Optional comma-separated local directories to scan for .vscode/mcp.json, .cursor/mcp.json, SKILL.md, CLAUDE.md, and .cursorrules (read-only).",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "~/Projects, ~/work/my-app",
+      "default": ""
+    },
+    {
+      "name": "defaultBuilderCode",
+      "title": "Default ERC-8021 Builder Code",
+      "description": "Default Base ERC-8021 builder code pre-filled in the encoder (e.g. baseapp or bc_yourcode).",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "baseapp",
+      "default": "baseapp"
+    }
+  ],
+  "commands": [
+    {
+      "name": "redact-clipboard",
+      "title": "Redact Clipboard for AI Chat",
+      "subtitle": "DevCrypto Privacy",
+      "description": "Instantly scan clipboard text offline with 12 secret/PII rules, replace secrets with deterministic [REDACTED_*_N] placeholders, and show a HUD summary.",
+      "mode": "no-view"
+    },
+    {
+      "name": "audit-mcp-configs",
+      "title": "Audit Local MCP & AI Agent Configs",
+      "subtitle": "DevCrypto Privacy",
+      "description": "Read-only offline security audit of Cursor, Claude Desktop, VS Code MCP configs and SKILL.md agent rules (MCP001-MCP011) with 0-100 Trust Score.",
+      "mode": "view"
+    },
+    {
+      "name": "quick-privacy-tools",
+      "title": "Quick Launch Privacy Suite",
+      "subtitle": "DevCrypto Privacy",
+      "description": "Launch installed macOS privacy apps (SnapPDF, SnapBlur, SnapCut), preview clipboard redaction, or open SecretShield AI, MCP Guard AI, VaultBridge AI & Ourano Audit API.",
+      "mode": "view"
+    },
+    {
+      "name": "erc8021-builder-code",
+      "title": "Encode / Decode ERC-8021 Builder Code",
+      "subtitle": "DevCrypto Privacy",
+      "description": "Instant offline Base ERC-8021 Schema 0x00 & 0x01 calldata suffix encoder, backwards decoder, and byte-level inspector.",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.18.1"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/node": "22.10.0",
+    "@types/react": "19.3.0",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "npx @raycast/api@latest publish",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/core.test.mjs",
+    "icon": "python3 scripts/generate_icon.py",
+    "verify": "npm run typecheck && npm test && npm run build"
+  }
+}
