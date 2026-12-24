@@ -4,7 +4,7 @@
   "title": "DevCrypto Privacy & AI Bar",
   "description": "Zero-telemetry macOS privacy & AI developer command bar: 1-keystroke clipboard secret redactor, offline MCP & SKILL.md security auditor, Privacy Suite launcher, and Base ERC-8021 Builder Code codec.",
   "icon": "command-icon.png",
-  "author": "shah_limon",
+  "author": "amaduescs",
   "platforms": [
     "macOS"
   ],

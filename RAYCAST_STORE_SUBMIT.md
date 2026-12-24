@@ -18,9 +18,9 @@ Verify every item locally before running `npm run publish`:
   - `"icon": "command-icon.png"` resolving to `assets/command-icon.png`
 - [ ] **Author Handle Alignment (REQUIRED — Verified CI Blocker)**:
   - `ray lint` and `raycast/extensions` CI (`Extensions / Check`) call `https://www.raycast.com/api/v1/users/<author>` and **reject any PR whose `"author"` handle is not a registered Raycast Store account**.
-  - Currently `"shah_limon"` returns `404 Not Found` on Raycast's user API.
+  - Currently `"amaduescs"` returns `404 Not Found` on Raycast's user API.
   - Before publishing:
-    1. Create/sign in to your free Raycast account at [https://www.raycast.com](https://www.raycast.com) and claim your handle (e.g. `shah_limon` or your chosen username).
+    1. Create/sign in to your free Raycast account at [https://www.raycast.com](https://www.raycast.com) and claim your handle (e.g. `amaduescs` or your chosen username).
     2. Set `"author": "<your-raycast-handle>"` in `package.json`.
     3. Re-run `npm run lint` to confirm **0 errors** across manifest, icons, skills, ESLint, and Prettier.
 - [x] **Extension Icon (`assets/command-icon.png`)**:
@@ -92,7 +92,7 @@ flowchart TD
     C2 --> OA["Ourano Audit API<br/>ourano.us/mcp?app=auditapi"]
     C3 --> TRIO["Native macOS Privacy Trio<br/>SnapPDF · SnapBlur · SnapCut<br/>devcrypto-hub + GitHub Releases / MAS"]
     C3 --> VB["Obsidian VaultBridge AI<br/>Local LLM + 127.0.0.1 MCP Bridge"]
-    C4 --> BASE["BaseReceipt8021 SDK & Grants<br/>github.com/Shah-Limon/base-erc8021-agent-receipts"]
+    C4 --> BASE["BaseReceipt8021 SDK & Grants<br/>github.com/amaduesCS/base-erc8021-agent-receipts"]
 
     SS --> AFD1["Afdian / Global MoR Checkout<br/>afdian.com/a/secretshield<br/>AI Coding Security Suite Pro (One-Time)"]
     MG --> AFD1
@@ -102,12 +102,12 @@ flowchart TD
 ### Conversion Touchpoints Built Directly Into the Extension
 
 1. **`Audit Local MCP & AI Agent Configs` Action Panel**:
-   - One-click **Get MCP Guard AI for VS Code / Cursor** (`https://github.com/Shah-Limon/vscode-mcp-guard`)
+   - One-click **Get MCP Guard AI for VS Code / Cursor** (`https://github.com/amaduesCS/vscode-mcp-guard`)
    - One-click **Open Ourano Audit API** (`https://ourano.us/mcp?app=auditapi`)
    - One-click **Upgrade to AI Coding Security Suite Pro** (`https://afdian.com/a/secretshield`)
 2. **`Quick Launch Privacy Suite` Native App Discovery**:
    - Installed `SnapPDF` / `SnapBlur` / `SnapCut` apps launch instantaneously with `Return`.
-   - Uninstalled apps display clear download/overview links (`https://shah-limon.github.io/devcrypto-hub/snappdf/`, `/snapblur/`, `/snapcut/`) + GitHub Releases (`Cmd+G`) + Afdian Pro links (`Cmd+P`).
+   - Uninstalled apps display clear download/overview links (`https://amaduescs.github.io/devcrypto-hub/snappdf/`, `/snapblur/`, `/snapcut/`) + GitHub Releases (`Cmd+G`) + Afdian Pro links (`Cmd+P`).
 3. **`Clipboard Redaction Preview` & `ERC-8021 Codec` Action Panels**:
    - Direct deep links into `SecretShield AI` (`vscode-secret-shield`) and `BaseReceipt8021` (`base-erc8021-agent-receipts`).
 
@@ -115,7 +115,7 @@ flowchart TD
 
 ## 5. Launch Day Promotion Checklist
 
-- [ ] Merge `raycast/extensions` PR and confirm live Store URL (`https://www.raycast.com/shah_limon/devcrypto-privacy-ai-bar`).
+- [ ] Merge `raycast/extensions` PR and confirm live Store URL (`https://www.raycast.com/amaduescs/devcrypto-privacy-ai-bar`).
 - [ ] Post launch thread on X tagging `@raycastapp` with a 20-second demo GIF (1-keystroke clipboard redaction → MCP Trust Score audit → ERC-8021 decode).
 - [ ] Cross-post in `r/raycast`, `r/cursor`, `r/ClaudeAI`, and 小红书 (`「Raycast 装这一个插件就够了：剪贴板自动脱敏 + 一键审计 Cursor/Claude MCP 漏洞」`).
 - [ ] Add Raycast Store install badge to `vscode-secret-shield`, `vscode-mcp-guard`, `obsidian-vaultbridge-ai`, and `devcrypto-hub` READMEs.

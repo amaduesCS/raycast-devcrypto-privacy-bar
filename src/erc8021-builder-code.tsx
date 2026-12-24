@@ -311,7 +311,7 @@ export default function Erc8021BuilderCodeCommand() {
                 {formAction}
                 <Action.OpenInBrowser
                   title="Open BaseReceipt8021 SDK on GitHub"
-                  url="https://github.com/Shah-Limon/base-erc8021-agent-receipts"
+                  url="https://github.com/amaduesCS/base-erc8021-agent-receipts"
                 />
               </ActionPanel>
             }
@@ -476,7 +476,7 @@ export default function Erc8021BuilderCodeCommand() {
                 {formAction}
                 <Action.OpenInBrowser
                   title="Open BaseReceipt8021 Repo"
-                  url="https://github.com/Shah-Limon/base-erc8021-agent-receipts"
+                  url="https://github.com/amaduesCS/base-erc8021-agent-receipts"
                 />
               </ActionPanel>
             }

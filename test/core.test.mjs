@@ -358,9 +358,9 @@ test("Privacy Suite: contains macOS Trio, AI Security Suite, Ourano Audit API, a
   const snapCut = PRIVACY_SUITE_CATALOG.find((t) => t.id === "snapcut");
   const ourano = PRIVACY_SUITE_CATALOG.find((t) => t.id === "ourano-audit-api");
 
-  assert.equal(snapPdf.webUrl, "https://shah-limon.github.io/devcrypto-hub/snappdf/");
-  assert.equal(snapBlur.webUrl, "https://shah-limon.github.io/devcrypto-hub/snapblur/");
-  assert.equal(snapCut.webUrl, "https://shah-limon.github.io/devcrypto-hub/snapcut/");
+  assert.equal(snapPdf.webUrl, "https://amaduescs.github.io/devcrypto-hub/snappdf/");
+  assert.equal(snapBlur.webUrl, "https://amaduescs.github.io/devcrypto-hub/snapblur/");
+  assert.equal(snapCut.webUrl, "https://amaduescs.github.io/devcrypto-hub/snapcut/");
   assert.equal(ourano.webUrl, "https://ourano.us/mcp?app=auditapi");
 
   const mockInstalled = [

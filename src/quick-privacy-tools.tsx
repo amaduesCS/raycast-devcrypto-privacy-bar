@@ -108,7 +108,7 @@ function ClipboardRedactionPreview() {
           />
           <Action.OpenInBrowser
             title="Get SecretShield AI for VS Code / Cursor"
-            url="https://github.com/Shah-Limon/vscode-secret-shield"
+            url="https://github.com/amaduesCS/vscode-secret-shield"
           />
         </ActionPanel>
       }

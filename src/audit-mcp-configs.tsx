@@ -234,7 +234,7 @@ export default function AuditMcpConfigsCommand() {
       />
       <Action.OpenInBrowser
         title="Get MCP Guard AI for VS Code / Cursor"
-        url="https://github.com/Shah-Limon/vscode-mcp-guard"
+        url="https://github.com/amaduesCS/vscode-mcp-guard"
       />
       <Action.OpenInBrowser title="Open Ourano Audit API (MCP Endpoint)" url="https://ourano.us/mcp?app=auditapi" />
       <Action.OpenInBrowser title="Upgrade to AI Coding Security Suite Pro" url="https://afdian.com/a/secretshield" />

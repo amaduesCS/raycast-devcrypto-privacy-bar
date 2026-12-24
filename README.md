@@ -29,10 +29,10 @@ Redact secrets from your clipboard in one keystroke before pasting into ChatGPT/
 
 This free Raycast extension unifies the **DevCrypto Studio** offline privacy & AI security ecosystem:
 
-- **Native macOS Privacy Trio**: [SnapPDF](https://shah-limon.github.io/devcrypto-hub/snappdf/) · [SnapBlur](https://shah-limon.github.io/devcrypto-hub/snapblur/) · [SnapCut](https://shah-limon.github.io/devcrypto-hub/snapcut/)
-- **VS Code / Cursor / Windsurf Extensions**: [SecretShield AI](https://github.com/Shah-Limon/vscode-secret-shield) · [MCP Guard AI](https://github.com/Shah-Limon/vscode-mcp-guard)
-- **Obsidian Local AI + MCP Bridge**: [Obsidian VaultBridge AI](https://github.com/Shah-Limon/obsidian-vaultbridge-ai)
-- **Base ERC-8021 & MCP Audit Infrastructure**: [BaseReceipt8021](https://github.com/Shah-Limon/base-erc8021-agent-receipts) · [Ourano Audit API](https://ourano.us/mcp?app=auditapi)
+- **Native macOS Privacy Trio**: [SnapPDF](https://amaduescs.github.io/devcrypto-hub/snappdf/) · [SnapBlur](https://amaduescs.github.io/devcrypto-hub/snapblur/) · [SnapCut](https://amaduescs.github.io/devcrypto-hub/snapcut/)
+- **VS Code / Cursor / Windsurf Extensions**: [SecretShield AI](https://github.com/amaduesCS/vscode-secret-shield) · [MCP Guard AI](https://github.com/amaduesCS/vscode-mcp-guard)
+- **Obsidian Local AI + MCP Bridge**: [Obsidian VaultBridge AI](https://github.com/amaduesCS/obsidian-vaultbridge-ai)
+- **Base ERC-8021 & MCP Audit Infrastructure**: [BaseReceipt8021](https://github.com/amaduesCS/base-erc8021-agent-receipts) · [Ourano Audit API](https://ourano.us/mcp?app=auditapi)
 - **Pro Bundles (Afdian)**: [AI Coding Security Suite Pro](https://afdian.com/a/secretshield) · [VaultBridge Pro](https://afdian.com/a/vaultbridge)
 
 ---
@@ -98,4 +98,4 @@ raycast-devcrypto-privacy-bar/
 
 ## License
 
-MIT © 2026 Shah-Limon (DevCrypto Studio)
+MIT © 2026 amaduesCS (DevCrypto Studio)
