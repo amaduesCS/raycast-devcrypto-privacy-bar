@@ -16,8 +16,13 @@ Verify every item locally before running `npm run publish`:
   - `"platforms": ["macOS"]`
   - `"categories": ["Developer Tools", "Security", "Productivity"]` (exact valid Title Case Store categories)
   - `"icon": "command-icon.png"` resolving to `assets/command-icon.png`
-- [ ] **Author Handle Alignment**:
-  - Confirm `"author"` in `package.json` matches your exact registered **Raycast Community handle** (currently `"shah_limon"` — update if your Raycast account username differs before opening the PR!).
+- [ ] **Author Handle Alignment (REQUIRED — Verified CI Blocker)**:
+  - `ray lint` and `raycast/extensions` CI (`Extensions / Check`) call `https://www.raycast.com/api/v1/users/<author>` and **reject any PR whose `"author"` handle is not a registered Raycast Store account**.
+  - Currently `"shah_limon"` returns `404 Not Found` on Raycast's user API.
+  - Before publishing:
+    1. Create/sign in to your free Raycast account at [https://www.raycast.com](https://www.raycast.com) and claim your handle (e.g. `shah_limon` or your chosen username).
+    2. Set `"author": "<your-raycast-handle>"` in `package.json`.
+    3. Re-run `npm run lint` to confirm **0 errors** across manifest, icons, skills, ESLint, and Prettier.
 - [x] **Extension Icon (`assets/command-icon.png`)**:
   - `512 × 512` PNG RGBA, visually verified, crisp silhouette at both `20×20` Root Search and `512×512` Store hero sizes, no small text, clean contrast on Light & Dark macOS themes.
 - [x] **Lockfile Present**:

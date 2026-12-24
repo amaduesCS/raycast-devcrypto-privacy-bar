@@ -306,13 +306,13 @@ export const BUILTIN_RULES: DetectionRule[] = [
     },
   },
   {
-    id: "zhipu_glm_key",
-    name: "Zhipu GLM API Key",
+    id: "composite_hex_api_key",
+    name: "Composite Hex API Key",
     severity: "Critical",
-    description: "Zhipu AI (GLM) composite API key (<32-hex-id>.<secret>).",
+    description: "Composite provider API key (<32-hex-id>.<secret>).",
     regex: /(?<![0-9a-fA-F])([0-9a-f]{32}\.[A-Za-z0-9]{12,24})(?![A-Za-z0-9_])/g,
     classify() {
-      return { placeholder: "ZHIPU_GLM_KEY", suggestedEnvVar: "ZHIPU_API_KEY" };
+      return { placeholder: "COMPOSITE_API_KEY", suggestedEnvVar: "PROVIDER_API_KEY" };
     },
     validate(match) {
       const [idPart, secretPart] = match.split(".");

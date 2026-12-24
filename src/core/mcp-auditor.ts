@@ -909,7 +909,7 @@ function parsePythonPackageSpec(spec: string): ParsedPackageSpec | null {
 
 const HIGH_CONFIDENCE_SECRET_PATTERNS = [
   { label: "OpenAI / Anthropic / AI API Key", re: /\bsk-(?:proj-|ant-|cp-|live-|svcacct-)?[A-Za-z0-9_-]{20,}\b/ },
-  { label: "Zhipu GLM API Key", re: /\b[0-9a-f]{32}\.[A-Za-z0-9]{12,24}\b/ },
+  { label: "Composite Hex API Key", re: /\b[0-9a-f]{32}\.[A-Za-z0-9]{12,24}\b/ },
   {
     label: "GitHub Personal Access Token",
     re: /\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{30,}\b|\bgithub_pat_[A-Za-z0-9_]{30,}\b/,

@@ -44,7 +44,7 @@ const SYNTH = {
   openai: ["sk", "proj", "9xK2mP7qR4vT8wZ1bN5cF3hJ6dL0yQ"].join("-"),
   anthropic: ["sk", "ant", "api03", "8mN4vB9cX2zL6kJ1hG5fD3sA7pW0qR"].join("-"),
   minimax: ["sk", "cp", "4wE9rT2yU7iO5pA1sD8fG3hJ6kL0zX"].join("-"),
-  zhipu: "4f9c2a8b1e7d6035a9c4b2e8f1d7a630" + "." + "9xK2mP7qR4vT8wZ1",
+  compositeKey: "4f9c2a8b1e7d6035a9c4b2e8f1d7a630" + "." + "9xK2mP7qR4vT8wZ1",
   github: ["gh", "p_", "9xK2mP7qR4vT8wZ1bN5cF3hJ6dL0yQ8eR5t"].join(""),
   aws: ["AK", "IA", "7X9K2M4P8Q3R6T1V"].join(""),
   gcp: ["AI", "za", "SyB9xK2mP7qR4vT8wZ1bN5cF3hJ6dL0yQ8e"].join(""),
@@ -77,7 +77,7 @@ test("Redactor: detects all 12 built-in secret & PII categories with determinist
     `OPENAI_AGAIN=${SYNTH.openai}`,
     `ANTHROPIC=${SYNTH.anthropic}`,
     `MINIMAX=${SYNTH.minimax}`,
-    `ZHIPU=${SYNTH.zhipu}`,
+    `COMPOSITE=${SYNTH.compositeKey}`,
     `GH=${SYNTH.github}`,
     `AWS=${SYNTH.aws}`,
     `GCP=${SYNTH.gcp}`,
@@ -104,7 +104,7 @@ test("Redactor: detects all 12 built-in secret & PII categories with determinist
   assert.ok(result.redactedText.includes("OPENAI_AGAIN=[REDACTED_OPENAI_KEY_1]"));
   assert.ok(result.redactedText.includes("ANTHROPIC=[REDACTED_ANTHROPIC_KEY_1]"));
   assert.ok(result.redactedText.includes("MINIMAX=[REDACTED_MINIMAX_KEY_1]"));
-  assert.ok(result.redactedText.includes("ZHIPU=[REDACTED_ZHIPU_GLM_KEY_1]"));
+  assert.ok(result.redactedText.includes("COMPOSITE=[REDACTED_COMPOSITE_API_KEY_1]"));
   assert.ok(result.redactedText.includes("GH=[REDACTED_GITHUB_TOKEN_1]"));
   assert.ok(result.redactedText.includes("AWS=[REDACTED_AWS_ACCESS_KEY_1]"));
   assert.ok(result.redactedText.includes("GCP=[REDACTED_GOOGLE_API_KEY_1]"));

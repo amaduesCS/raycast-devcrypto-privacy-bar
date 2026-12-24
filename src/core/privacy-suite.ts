@@ -125,7 +125,7 @@ export const PRIVACY_SUITE_CATALOG: SuiteToolEntry[] = [
   {
     id: "obsidian-vaultbridge-ai",
     name: "Obsidian VaultBridge AI",
-    tagline: "Local-LLM Chat (Ollama/GLM/DeepSeek) + Redacted Localhost MCP Bridge for Obsidian",
+    tagline: "Local-LLM Chat (Ollama/LM Studio/DeepSeek) + Redacted Localhost MCP Bridge for Obsidian",
     category: "ai-security-suite",
     categoryLabel: "AI Coding & Knowledge Security Suite",
     badge: "Obsidian Plugin",
@@ -136,9 +136,9 @@ export const PRIVACY_SUITE_CATALOG: SuiteToolEntry[] = [
     highlights: [
       "Exposes your Obsidian vault to Claude Desktop & Cursor over 127.0.0.1 MCP",
       "Built-in offline secret redaction before any note reaches an LLM",
-      "Supports Ollama, LM Studio, GLM-5.4, DeepSeek & OpenAI-compatible endpoints",
+      "Supports Ollama, LM Studio, DeepSeek & OpenAI-compatible endpoints",
     ],
-    keywords: ["obsidian", "vaultbridge", "mcp", "ollama", "deepseek", "glm", "notes"],
+    keywords: ["obsidian", "vaultbridge", "mcp", "ollama", "lm-studio", "deepseek", "notes"],
   },
 
   // 3. Web3 / MCP Audit Infrastructure
